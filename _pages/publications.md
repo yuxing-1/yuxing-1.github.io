@@ -16,7 +16,7 @@ author_profile: true
 *corresponding author, ^equal contribution
 <ul id="customlistjournal" style="counter-reset: elementcounter 12;">
 
-<li> L. Wang, <b>Y. Xing</b>, S. Huang, C. Altafini, K. H. Johansson. Social power games for parallel Friedkin-Johnsen models, <i>IEEE Transactions on Automatic Control</i>, early access, 2025. [<a href="/papers/J2025TAC.pdf">pdf</a>]
+<li> L. Wang, <b>Y. Xing</b>, S. Huang, C. Altafini, K. H. Johansson. Social power games for parallel Friedkin-Johnsen models, <i>IEEE Transactions on Automatic Control</i>, vol. 71, no. 5, pp. 3074-3089, 2026. [<a href="/papers/J2025TAC.pdf">pdf</a>]
 </li>
 
 <li> P. Duan, T. Liu, <b>Y. Xing</b>, and K. H. Johansson. Robust data-driven Kalman filtering for unknown linear systems using maximum likelihood optimization, <i>Automatica</i>, vol. 180, p. 112474, 2025. [<a href="/papers/J2025Automatica.pdf">pdf</a>] [<a href="https://arxiv.org/pdf/2311.18096">extended version</a>]
