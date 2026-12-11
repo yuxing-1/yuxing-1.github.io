@@ -56,14 +56,14 @@ author_profile: true
 
 <ul id="customlistconference" style="counter-reset: elementcounter 20;">
 
-<li> <b>Y. Xing</b>, A. Bizyaeva, K. H. Johansson. Behavior of nonlinear opinion dynamics over large networks, <i>IEEE Conference on Decision and Control (CDC)</i>, 2026.
+<li> <b>Y. Xing</b>, A. Bizyaeva, K. H. Johansson. Behavior of nonlinear opinion dynamics over large networks, <i>IEEE Conference on Decision and Control (CDC)</i>, 2026. [<a href="https://arxiv.org/pdf/2609.14086">extended version</a>]
 </li>
 
-<li> Z. Tang, <b>Y. Xing</b>. Embodied opinion dynamics for safety-critical motion control in dynamic environments, <i>23nd IFAC World Congress</i>, 2026. 
+<li> Z. Tang, <b>Y. Xing</b>. Embodied opinion dynamics for safety-critical motion control in dynamic environments, <i>23nd IFAC World Congress</i>, 2026. [<a href="https://arxiv.org/pdf/2606.13465">pdf</a>]
 </li>
 
 <li> <b>Y. Xing</b>, A. Raghavan, M. T. Schaub, K. H. Johansson. Approximate simulation-based verification of compatibility of the Friedkin-Johnsen model with binary observations, <i>European Control Conference (ECC)</i>, pp. 3303-3308, 2026.  
-</li>
+</li> [<a href="https://arxiv.org/pdf/2604.05196">extended version</a>]
 
 <li> L. Wang, <b>Y. Xing</b>, Y. Yi, K. H. Johansson. How can an influencer maximize her social power?, <i>IEEE Conference on Decision and Control (CDC)</i>, pp. 5911-5916, 2025. [<a href="/papers/C2025CDC.pdf">pdf</a>]
 </li>
