@@ -1,6 +1,14 @@
 ---
-permalink: /chinese/
+layout: single
 title: "中文"
+permalink: /chinese/
+author_profile: true
+---
+
+---
+layout: single
+title: "Publications"
+permalink: /publications/
 author_profile: true
 ---
 
