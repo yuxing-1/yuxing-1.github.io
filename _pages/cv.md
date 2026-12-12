@@ -18,6 +18,14 @@ redirect_from:
   * Division of Decision and Control Systems, KTH Royal Institute of Technology, Sweden
   * Supervisor: Prof. Karl Henrik Johansson
 
+<!--
+* 2026 -- : Professor (Tenure-Track)
+  * School of Automation, Beijing Institute of Technology, China
+* 2025 -- 2026:  Humboldt Research Fellow
+  * Computational Network Science, RWTH Aachen University, Germany
+  * Host: Prof. Michael Schaub 
+-->
+
 ## Education
 
 * Ph.D in Operational Research and Cybernetics, 2020
