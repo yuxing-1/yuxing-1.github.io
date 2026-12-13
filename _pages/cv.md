@@ -12,7 +12,7 @@ redirect_from:
 ## Work experience
 * 2026 -- : Professor (Tenure-Track)
   * School of Automation, Beijing Institute of Technology, China
-* 2025 -- 2026:  Humboldt Research Fellow
+* 2025 -- 2026 :  Humboldt Research Fellow
   * Computational Network Science, RWTH Aachen University, Germany
   * Host: Prof. Michael Schaub 
 * 2020 -- 2025 : Postdoctoral Researcher
