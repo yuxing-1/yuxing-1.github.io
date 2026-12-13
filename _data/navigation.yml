@@ -9,8 +9,8 @@ main:
   - title: "Home"
     url: /about/
 
-  # - title: "中文"
-    # url: /chinese/
+  - title: "中文"
+    url: /chinese/
     
   - title: "Research"
     url: /research/
