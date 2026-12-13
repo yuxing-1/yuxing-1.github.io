@@ -15,14 +15,15 @@ redirect_from:
 * 2025 -- 2026:  Humboldt Research Fellow
   * Computational Network Science, RWTH Aachen University, Germany
   * Host: Prof. Michael Schaub 
+* 2020 -- 2025 : Postdoctoral Researcher
+  * Division of Decision and Control Systems, KTH Royal Institute of Technology, Sweden
+  * Supervisor: Prof. Karl Henrik Johansson
+
 <!--
 * 2025 -- : Humboldt Research Fellow
   * Computational Network Science, RWTH Aachen University, Germany
   * Host: Prof. Michael Schaub 
 -->
-* 2020 -- 2025 : Postdoctoral Researcher
-  * Division of Decision and Control Systems, KTH Royal Institute of Technology, Sweden
-  * Supervisor: Prof. Karl Henrik Johansson
 
 ## Education
 
