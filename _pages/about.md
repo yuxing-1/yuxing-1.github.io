@@ -15,7 +15,7 @@ I am a Professor (Tenure-Track) at School of Automation, Beijing Institute of Te
 
 
 ### News
-***Dec, 2026*** -- I recently joined Beijing Institute of Technology in China as a tenure-track Professor.
+***Dec, 2026*** -- I recently joined Beijing Institute of Technology in China as a tenure-track Professor.  
 ***Dec, 2026*** -- New preprint "Nonlinear opinion dynamics over graphons" is now on [arXiv](https://arxiv.org/pdf/2612.16030).  
 ***Jul, 2026*** -- [Paper](https://arxiv.org/pdf/2609.14086) accepted by 2026 IEEE CDC.  
 ***Apr, 2026*** -- [Paper](https://arxiv.org/pdf/2606.13465) accepted by 23nd IFAC World Congress.  
