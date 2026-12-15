@@ -1,18 +1,42 @@
 #customlistjournal {
-    /* delete default counter */
+    /* Remove default list bullets */
     list-style-type: none;
-    /* create custom counter and set it to 0 */
-    /* counter-reset: elementcounter 100; */
-    margin-left:0.8em; text-indent:-2.8em;
+
+    /* Set the overall left margin */
+    margin-left: 0.8em;
+    padding-left: 0;
 }
 
-#customlistjournal>li:before {
-    /* print out "Element " followed by the current counter value */
-    content: "[J" counter(elementcounter) "]";
-    padding-right:0.2em; 
-    /* increment counter */
-    counter-increment: elementcounter -1;
+/* Reserve a fixed column for reference numbers. 
+    If three-digit numbers are needed (e.g., [J100]),
+    increase 3.2em to 3.8em in all three width settings below. */
+#customlistjournal > li {
+    padding-left: 3.2em;
 }
+
+/* Generate custom journal reference numbers */
+#customlistjournal > li::before {
+    /* Automatically generate [J11], [J10], [J9], etc. */
+    content: "[J" counter(elementcounter) "]";
+
+    /* Decrease the counter by 1 for each entry */
+    counter-increment: elementcounter -1;
+
+    /* Set a fixed width for two-digit journal numbers */
+    display: inline-block;
+    width: 3.2em;
+
+    /* Align the number column with the left edge */
+    margin-left: -3.2em;
+
+    /* Add spacing between the number and author */
+    padding-right: 0.2em;
+
+    /* Right-align numbers for consistent author alignment */
+    box-sizing: border-box;
+    text-align: right;
+}
+
 
 #customlistconference {
     /* delete default counter */
