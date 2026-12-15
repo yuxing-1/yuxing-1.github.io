@@ -1,54 +1,55 @@
 
-#customlistjournal {
+/* Common settings for journal and conference references */
+#customlistjournal,
+#customlistconference {
+    /* Shared reference number column width */
+    --ref-column-width: 3em;
+
     /* Remove default list bullets */
     list-style-type: none;
+
+    /* Align lists with the left edge of the corresponding author */
     margin-left: 0;
     padding-left: 0;
 }
 
-/* Reserve space for reference numbers */
-#customlistjournal > li {
+/* Reserve the same space for all reference entries */
+#customlistjournal > li,
+#customlistconference > li {
     position: relative;
-    padding-left: 2.9em;
+
+    /* Reserve space for the reference number and a small gap */
+    padding-left: calc(var(--ref-column-width) + 0.3em);
 }
 
-/* Generate custom journal reference numbers */
+/* Generate journal reference numbers */
 #customlistjournal > li::before {
-    /* Automatically generate [J11], [J10], [J9], etc. */
     content: "[J" counter(elementcounter) "]";
+}
 
+/* Generate conference reference numbers */
+#customlistconference > li::before {
+    content: "[C" counter(elementcounter) "]";
+}
+
+/* Common formatting for both reference number types */
+#customlistjournal > li::before,
+#customlistconference > li::before {
     /* Decrease the counter by 1 for each entry */
     counter-increment: elementcounter -1;
 
-    /* Set a fixed width for two-digit numbers */
+    /* Use the same fixed-width number column */
     position: absolute;
     left: 0;
-    width: 2.6em;
+    width: var(--ref-column-width);
 
-    /* Add spacing between the number and author */
+    /* Prevent number wrapping */
     white-space: nowrap;
 
     /* Left-align all reference numbers */
     text-align: left;
 }
 
-
-
-#customlistconference {
-    /* delete default counter */
-    list-style-type: none;
-    /* create custom counter and set it to 0 */
-    /* counter-reset: elementcounter;*/
-    margin-left:0.8em; text-indent:-2.8em;
-}
-
-#customlistconference>li:before {
-    /* print out "Element " followed by the current counter value */
-    content: "[C" counter(elementcounter) "]";
-    padding-right:0.2em; 
-    /* increment counter */
-    counter-increment: elementcounter -1;
-}
 
 #customlisttalk {
     /* delete default counter */
