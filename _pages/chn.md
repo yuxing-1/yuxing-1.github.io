@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "中文"
+title: "中文主页"
 permalink: /chinese/
 author_profile: true
 ---
