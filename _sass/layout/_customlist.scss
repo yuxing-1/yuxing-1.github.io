@@ -1,17 +1,15 @@
+
 #customlistjournal {
     /* Remove default list bullets */
     list-style-type: none;
-
-    /* Set the overall left margin */
     margin-left: 0.8em;
     padding-left: 0;
 }
 
-/* Reserve a fixed column for reference numbers. 
-    If three-digit numbers are needed (e.g., [J100]),
-    increase 3.2em to 3.8em in all three width settings below. */
+/* Reserve space for reference numbers */
 #customlistjournal > li {
-    padding-left: 3.2em;
+    position: relative;
+    padding-left: 2.9em;
 }
 
 /* Generate custom journal reference numbers */
@@ -22,20 +20,18 @@
     /* Decrease the counter by 1 for each entry */
     counter-increment: elementcounter -1;
 
-    /* Set a fixed width for two-digit journal numbers */
-    display: inline-block;
-    width: 3.2em;
-
-    /* Align the number column with the left edge */
-    margin-left: -3.2em;
+    /* Set a fixed width for two-digit numbers */
+    position: absolute;
+    left: 0;
+    width: 2.6em;
 
     /* Add spacing between the number and author */
-    padding-right: 0.2em;
+    white-space: nowrap;
 
-    /* Right-align numbers for consistent author alignment */
-    box-sizing: border-box;
-    text-align: right;
+    /* Left-align all reference numbers */
+    text-align: left;
 }
+
 
 
 #customlistconference {
